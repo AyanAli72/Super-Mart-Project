@@ -1,4 +1,4 @@
-#                           --------(AYAN ALI, ABDULLAH USMANI, SHAYAN)---------
+#                          - -------------(AYAN ALI,MUSAB)---------------
 #                                ---------  SUPER MART 🛒 --------
 #                             ------Welcome To SuperMart Program-------
 #                          ----------Midterm Project - Python-------------
@@ -207,4 +207,5 @@ while True:
 # -------------------------------
 # END OF PROGRAM
 # -------------------------------
+
 
